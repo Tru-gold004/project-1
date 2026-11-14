@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.tree {
+    border: 2px solid black;
+    margin: 20px;
+    padding: 20px;
+}
+
+.biko {
+    border-bottom: 2px solid red;
+    margin: 20px;
+    padding: 20px;
+}
+
+.pele {
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 20px;
+}
+
+.yeah {
+    border-left: 2px solid blue;
+    background-color: aqua;
+    margin: 20px;
+    padding: 20px;
+}
+
+.circle {
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    background: transparent;
+    border-radius: 100%;
+    margin: 10px;
+    padding: 10px;
+}
+
+.square {
+    width: 80%;
+    height: 50px;
+    background: transparent;
+    border: 2px solid black;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin: 20px;
+    padding: 20px;
+}
+
+.nope {
+    border-top: 20px solid red;
+    background-color: blue;
+    margin: 50px;
+    padding: 50px;
+    color: white;
+}
+
+.off h3 {
+    background-color: red;
+    color: antiquewhite;
+    margin: 20px;
+    padding: 20px;
+}
+
+.off h2 {
+    border: 5px soild black;
+    width: 400px;;
+    height: 300px;
+    margin: 20px;
+    background-color: aquamarine;
+    overflow: auto;
+}
+
+.wet {
+    background-color: blueviolet;
+    color: whitesmoke;
+    margin: 20px;
+    padding: 20px;
+    width:20%;
+}

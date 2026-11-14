@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --sky: #a9dcf5;
+    --sky-shadow: #7cc3ea;
+    --red: #e9482f;
+    --ink: #2b3a4a;
+    --paper: #ffffff;
+    --line: #e4e9ee;
+}
+
+body {
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: var(--sky);
+    color: var(--ink);
+}
+
+.calendar {
+    width: min(100%, 420px);
+    background: var(--paper);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 14px 14px 0 var(--sky-shadow);
+}
+
+/* ---------- Red header ---------- */
+.calendar-header {
+    background: var(--red);
+    color: #fff;
+    padding: 22px 16px;
+    text-align: center;
+}
+
+.calendar-header h1 {
+    font-size: clamp(1.4rem, 6vw, 1.9rem);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.calendar-header strong {
+    font-weight: 800;
+}
+
+/* ---------- Grid ---------- */
+.calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 6px 0 14px;
+}
+
+.calendar-table th,
+.calendar-table td {
+    text-align: center;
+    padding: 12px 0;
+    font-size: 1rem;
+}
+
+/* day names */
+.calendar-table th {
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-bottom: 1px solid var(--line);
+}
+
+/* dates */
+.calendar-table td {
+    font-weight: 500;
+}
+
+/* Sundays (first column) in red, header and dates */
+.calendar-table th:first-child,
+.calendar-table td:first-child {
+    color: var(--red);
+    font-weight: 700;
+}
+
+/* subtle hover on real dates only */
+.calendar-table td:not(:empty):hover {
+    background: #fdeeea;
+    cursor: pointer;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 380px) {
+
+    .calendar-table th,
+    .calendar-table td {
+        padding: 9px 0;
+        font-size: 0.9rem;
+    }
+}

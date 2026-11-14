@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html body {
+    background-color: #606c38;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transform: scale(1.5);
+}
+.btns{
+    padding: 15px 40px;
+    border: none;
+    outline: none;
+    color: #e5e5e5;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+}
+
+.btns::after{
+    content: "";
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #414833;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+}
+
+.btns::before{
+    content: "";
+   background: linear-gradient(45deg,
+   #e85d04, #7400b8, #9d0208, #ffc300,
+   #fb8500, #d90429, #ff0054, #132a13
+   );
+   position: absolute;
+   top: -2px;
+   left: -2px;
+   background-size: 600%;
+   z-index: -1;
+   width: calc(100% + 4px);
+   height: calc(100% + 4px);
+   filter: blur(8px);
+   animation: shine 20s linear infinite;
+   transition: opacity 3s ease-in-out;
+   border-radius: 10px;
+   opacity: 1;
+}
+
+@keyframes shine {
+    0%{background-position: 0 0;}
+    50%{background-position: 400% 0;}
+    100%{background-position: 0 0;}
+}
+
+.btns:hover::before{
+    opacity: 1;
+}
+
+.btns:active::after{
+    background: transparent;
+}
+
+.btns:active{
+    color: #0b090a;
+    font-weight: bold;
+}

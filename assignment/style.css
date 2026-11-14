@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.tea {
+    width: 100%;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: orangered;
+    height: 200vh;
+}
+
+.BG1 {
+    background-image: url(../Img/mg1.jpg);
+}
+
+.BG2 {
+    background-image: url(../Img/ImgBG2.jpg);
+}
+
+.BG3 {
+    background-image: url(../Img/ImgBG3.jpg);
+}
+
+.BG4 {
+    background-image: url(../Img/mg2.jpg);
+}
+
+.BG5 {
+    background-image: url(../Img/mg3.jpg)
+}
+
+.BG6 {
+    background-image: url(../Img/mg6.jpg);
+}
+
+.BG7 {
+    background-image: url(../Img/ImgBG7.jpg);
+}
+
+.BG8 {
+    background-image: url(../Img/mg7.jpg);
+}

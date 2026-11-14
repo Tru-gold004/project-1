@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+h2 {
+    background-color: crimson;
+    text-align: center;
+    margin: 30px;
+    padding: 20px;
+    color: white;
+}
+
+.tea {
+    background-color: gray;
+    width: 100%;
+    padding: 20px;
+    margin: 0px;
+    height: 500px;
+    margin-top: 60px;
+}
+
+.equal {
+    background-color: rgba(220, 20, 60, 0.918);
+    height: 500px;
+    padding: 20px;
+    margin: auto;
+    width: 80%;
+    border-radius: 40px;
+    margin-top: -60px;
+    color: white;
+    text-align: center;
+}
+
+.equal input {
+    width: 100%;
+    outline: 0;
+    border: 0;
+    padding: 30px;
+    margin-top: 20px;
+    border-radius: 30px;
+    color: darkblue;
+    background-color: transparent;
+    border-bottom: 4px solid white;
+    font-size: 20px;
+    font-family: monospace;
+    transition: all 1.5s ease-in-out;
+}
+
+.equal h1 {
+    color: white;
+    text-align: center;
+}
+
+.equal input::placeholder{
+    color: darkblue;
+}
+
+.equal input:focus::placeholder{
+    opacity: 0;
+}
+
+.equal input:focus{
+    box-shadow: 0 0 3px 4px white;
+}
+
+
+.equal button{
+    border: 0;
+    background-color: transparent;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border-bottom: 3px solid white;
+    color: darkblue;
+    transition: click ease-in 1s;
+}
+
+.equal button:focus{
+    box-shadow: 0 0 4px 4px white ;
+}
