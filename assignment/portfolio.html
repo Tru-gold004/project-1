@@ -1,287 +1,421 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sagar Shah – Full Stack Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+   
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+
+
     <link rel="stylesheet" href="portfolio.css">
 </head>
 
 <body>
 
+   
     <header>
-        <div class="wrap nav">
-            <a class="logo" href="#top">&lt;SS /&gt;</a>
-            <button class="icon-btn burger" id="open" aria-label="Open menu">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M3 5h14M3 10h14M3 15h14" />
-                </svg>
-            </button>
-            <nav class="menu" id="menu">
-                <button class="icon-btn close burger" id="close" aria-label="Close menu">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M4 4l12 12M16 4L4 16" />
-                    </svg>
-                </button>
-                <a href="#about">About</a><a href="#work">Work</a><a href="#testimonials">Testimonials</a><a
-                    href="#contact">Contact</a>
-                <button class="icon-btn" id="theme" aria-label="Switch theme">
-                    <svg class="moon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M15 10.5A6.5 6.5 0 117.5 3a5 5 0 007.5 7.5z" />
-                    </svg>
-                    <svg class="sun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="9" cy="9" r="3.5" />
-                        <path
-                            d="M9 1v2M9 15v2M1 9h2M15 9h2M3.3 3.3l1.4 1.4M13.3 13.3l1.4 1.4M3.3 14.7l1.4-1.4M13.3 4.7l1.4-1.4" />
-                    </svg>
-                </button>
-                <a class="btn" href="#">Download CV</a>
-            </nav>
-        </div>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">CHI<span>NAZA/>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Let's Talk <i class="ri-arrow-up-right-line"></i></a>
+
+        </nav>
     </header>
 
-    <main id="top">
-        <section class="hero">
-            <div class="wrap">
-                <div>
-                    <h1>Hi, I’m Sagar 👋</h1>
-                    <p>I’m a full stack developer (React.js &amp; Node.js) with a focus on creating (and occasionally
-                        designing) exceptional digital experiences that are fast, accessible, visually appealing, and
-                        responsive. Even though I have been creating web applications for over 7 years, I still love it
-                        as if it was something new.</p>
-                    <div class="meta">
-                        <div>📍 Ahmedabad, India</div>
-                        <div><span class="dot"></span>Available for new projects</div>
-                    </div>
-                    <div class="socials">
-                        <a href="#" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2">
-                                <path
-                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 00-1-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0020 4.8 5 5 0 0019.9 1S18.7.7 16 2.5a13.4 13.4 0 00-7 0C6.3.7 5.1 1 5.1 1A5 5 0 005 4.8a5.4 5.4 0 00-1.5 3.8c0 5.4 3.3 6.5 6.4 7a3.4 3.4 0 00-1 2.6V22" />
-                            </svg></a>
-                        <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2">
-                                <path
-                                    d="M23 3a10.9 10.9 0 01-3.1 1.5 4.5 4.5 0 00-7.7 4.1A12.9 12.9 0 013 4.1s-4 9 5 13a13 13 0 01-8 2c9 5 20 0 20-11.5 0-.3 0-.6-.1-.8A7.7 7.7 0 0023 3z" />
-                            </svg></a>
-                        <a href="#" aria-label="Frontend Mentor"><svg width="18" height="18" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="4" y="3" width="16" height="18" rx="2" />
-                                <path d="M8 8h8M8 12h8M8 16h4" />
-                            </svg></a>
-                    </div>
-                </div>
-                <div class="photo" role="img" aria-label="Portrait of Sagar">🧑‍💻</div>
-            </div>
-        </section>
 
-        <section id="about" class="alt">
-            <div class="wrap">
-                <span class="tag">About me</span>
-                <div class="about">
-                    <div class="photo" role="img" aria-label="Photo of Sagar">🌴</div>
-                    <div>
-                        <h2>Curious about me? Here you have it:</h2>
-                        <p>I’m a passionate, <a href="#">self-proclaimed designer</a> who specializes in full stack
-                            development (React.js &amp; Node.js). I am very enthusiastic about bringing the technical
-                            and visual aspects of digital products to life. User experience, pixel perfect design, and
-                            writing clean, readable, highly performant code matters to me.</p>
-                        <p>I began my journey as a web developer in 2015, and since then, I’ve continued to grow and
-                            evolve as a developer, taking on new challenges and learning the latest technologies along
-                            the way. Now, in my early thirties, 7 years after starting my web development journey, I’m
-                            building cutting-edge web applications using modern technologies such as Next.js,
-                            TypeScript, Nestjs, TailwindCss, Supabase and much more.</p>
-                        <p>I am very much a progressive thinker and enjoy working on products end to end, from ideation
-                            all the way to development.</p>
-                        <p>When I’m not in full on developer mode, you can find me hovering around on twitter or on
-                            indie hacker, witnessing the journey of early startups or following the news about indie
-                            hacking. You can follow me on <a href="#">Twitter</a> where I share tech-related bites and
-                            build in public, or you can follow me on <a href="#">GitHub</a>.</p>
-                        <p>Finally, some quick bits about me.</p>
-                        <ul class="facts">
-                            <li>B.E. in Computer Engineering</li>
-                            <li>Avid learner</li>
-                            <li>Full time freelancer</li>
-                            <li>Aspiring indie hacker</li>
-                        </ul>
-                        <p>One last thing, I’m available for freelance work, so feel free to reach out and say hello! I
-                            promise I don’t bite 😉</p>
-                    </div>
-                </div>
+    <section class="home section" id="home">
+    
+        <div class="container home-content">
+    
+            <p class="intro">
+                <span class="gold-dot"></span>
+                HELLO, I'M CHINAZA VICTORIA
+            </p>
+    
+            <h1>
+                Creating Digital<br>
+                <span>Experiences with Purpose.</span>
+            </h1>
+    
+            
+            <div class="profile-image">
+                <img src="../Img/ChatGPT Image May 15, 2026, 01_45_33 PM.png" alt="My professional portrait">
             </div>
-        </section>
-
-        <section>
-            <div class="wrap">
-                <span class="tag">Skills</span>
-                <h2 class="title">The skills, tools and technologies I am really good at:</h2>
-                <div class="skills">
-                    <div class="skill"><i style="background:#f7df1e;color:#222">JS</i>Javascript</div>
-                    <div class="skill"><i style="background:#3178c6">TS</i>Typescript</div>
-                    <div class="skill"><i style="background:#0b1a2e;color:#61dafb">⚛</i>React</div>
-                    <div class="skill"><i style="background:#111;border:1px solid #444">N</i>Next.js</div>
-                    <div class="skill"><i style="background:#3c873a">⬢</i>Node.js</div>
-                    <div class="skill"><i style="background:#222">ex</i>Express.js</div>
-                    <div class="skill"><i style="background:#e0234e">N</i>Nest.js</div>
-                    <div class="skill"><i style="background:#010101;border:1px solid #444">⚡</i>Socket.io</div>
-                    <div class="skill"><i style="background:#336791">🐘</i>PostgreSQL</div>
-                    <div class="skill"><i style="background:#47a248">🍃</i>MongoDB</div>
-                    <div class="skill"><i style="background:#cd6799">S</i>Sass/Scss</div>
-                    <div class="skill"><i style="background:#06b6d4">≈</i>Tailwindcss</div>
-                    <div class="skill"><i style="background:#a259ff">F</i>Figma</div>
-                    <div class="skill"><i style="background:#17202c;border:1px solid #444">cy</i>Cypress</div>
-                    <div class="skill"><i style="background:#ff4785">S</i>Storybook</div>
-                    <div class="skill"><i style="background:#f05032">◆</i>Git</div>
-                </div>
+    
+            <h2 class="home-subtitle">
+                Designer. Creator. <span>Developer.</span>
+            </h2>
+    
+            <p class="home-description">
+                I'm a creative individual passionate about design,
+                technology and building clean, functional and
+                meaningful digital experiences.
+            </p>
+    
+            <div class="home-buttons">
+    
+                <a href="#work" class="gold-button">
+                    Explore My Work
+                    <i class="ri-arrow-right-line"></i>
+                </a>
+    
+                <a href="#contact" class="outline-button">
+                    Contact Me
+                </a>
+    
             </div>
-        </section>
+    
+            <div class="home-bottom">
+                <span>DESIGN. BUILD. CREATE.</span>
+    
+                <a href="#about">
+                    SCROLL TO EXPLORE
+                    <i class="ri-arrow-down-line"></i>
+                </a>
+            </div>
+    
+        </div>
+    
+    </section>
 
-        <section class="alt">
-            <div class="wrap">
-                <span class="tag">Experience</span>
-                <h2 class="title">Here is a quick summary of my most recent experiences:</h2>
-                <div class="exp">
-                    <article class="job">
-                        <div class="co">upwork</div>
+
+
+    <section class="about section" id="about">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">01 / ABOUT ME</span>
+                <h2>A little about <span>myself.</span></h2>
+            </div>
+
+            <div class="about-layout">
+
+                <div class="about-text">
+                    <h3>
+                        Design-minded.<br>
+                        Detail-oriented.<br>
+                        Always learning.
+                    </h3>
+
+                    <p>
+                        I'm a creative individual with an interest in
+                        technology, design and digital experiences.
+                        I enjoy transforming ideas into simple,
+                        thoughtful and visually appealing designs.
+                    </p>
+
+                    <p>
+                        My approach combines creativity with
+                        functionality. I'm continuously developing
+                        my skills and exploring new ways to create
+                        better digital experiences.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        Let's connect
+                        <i class="ri-arrow-right-up-line"></i>
+                    </a>
+                </div>
+
+
+                <div class="skills-box" id="skills">
+
+                    <span class="section-label">02 / MY SKILLS</span>
+
+                    <h3>Tools & Technologies</h3>
+
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="ri-figma-line"></i>
+                        </div>
+
                         <div>
-                            <div class="job-head">Sr. Frontend Developer <span>Nov 2021 - Present</span></div>
-                            <ul>
-                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                                <li>Ut pretium arcu et massa semper, id fringilla leo semper.</li>
-                                <li>Sed quis justo ac magna.</li>
-                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                            </ul>
+                            <h4>Figma</h4>
+                            <p>UI/UX Design</p>
                         </div>
-                    </article>
-                    <article class="job">
-                        <div class="co">upwork</div>
+
+                        <span class="skill-number">01</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="ri-html5-line"></i>
+                        </div>
+
                         <div>
-                            <div class="job-head">Team Lead <span>Jul 2017 - Oct 2021</span></div>
-                            <ul>
-                                <li>Sed quis justo ac magna.</li>
-                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                                <li>Sed quis justo ac magna.</li>
-                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                            </ul>
+                            <h4>HTML</h4>
+                            <p>Web Structure</p>
                         </div>
-                    </article>
-                    <article class="job">
-                        <div class="co">upwork</div>
+
+                        <span class="skill-number">02</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="ri-css3-line"></i>
+                        </div>
+
                         <div>
-                            <div class="job-head">Full Stack Developer <span>Dec 2015 - May 2017</span></div>
-                            <ul>
-                                <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
-                                    consectetur adipiscing elit.</li>
-                            </ul>
+                            <h4>CSS</h4>
+                            <p>Web Styling</p>
                         </div>
-                    </article>
+
+                        <span class="skill-number">03</span>
+                    </div>
+
                 </div>
-            </div>
-        </section>
 
-        <section id="work">
-            <div class="wrap">
-                <span class="tag">Work</span>
-                <h2 class="title">Some of the noteworthy projects I have built:</h2>
-                <div class="projects">
-                    <article class="project">
-                        <div class="shot">
-                            <div class="mock"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+   
+    <section class="work section" id="work">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">03 / SELECTED WORK</span>
+                <h2>Things I've <span>created.</span></h2>
+
+                <p class="section-description">
+                    A selection of projects that reflect my creativity,
+                    learning and approach to design.
+                </p>
+            </div>
+
+
+            <div class="work-grid">
+
+    
+                <div class="work-card">
+
+                    <div class="work-top">
+                        <span> UI DESIGN</span>
+                        <i class="ri-arrow-up-right-line"></i>
+                    </div>
+
+                    <div class="project-preview preview-one">
+                        <i class="ri-layout-4-line"></i>
+                    </div>
+
+                    <div class="work-info">
+                        <h3>Website Design</h3>
+                        <p>A clean and modern website interface.</p>
+
+                        <div class="project-tags">
+                            <span>Figma</span>
+                            <span>UI Design</span>
                         </div>
-                        <div class="info">
-                            <h3>Fiskil</h3>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec urna ac tellus
-                                volutpat viverra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
-                                posuere cubilia curae.</p>
-                            <div class="chips">
-                                <span>React</span><span>Next.js</span><span>Typescript</span><span>PostgreSQL</span><span>Tailwindcss</span><span>Figma</span><span>Cypress</span><span>Storybook</span><span>Git</span>
-                            </div><a href="#" aria-label="Open project">↗</a>
-                        </div>
-                    </article>
-                    <article class="project rev">
-                        <div class="shot">
-                            <div class="mock"></div>
-                        </div>
-                        <div class="info">
-                            <h3>Fiskil</h3>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec urna ac tellus
-                                volutpat viverra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
-                                posuere cubilia curae.</p>
-                            <div class="chips">
-                                <span>React</span><span>Next.js</span><span>Typescript</span><span>PostgreSQL</span><span>Tailwindcss</span><span>Figma</span><span>Cypress</span><span>Storybook</span><span>Git</span>
-                            </div><a href="#" aria-label="Open project">↗</a>
-                        </div>
-                    </article>
-                    <article class="project">
-                        <div class="shot">
-                            <div class="mock"></div>
-                        </div>
-                        <div class="info">
-                            <h3>Fiskil</h3>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec urna ac tellus
-                                volutpat viverra. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
-                                posuere cubilia curae.</p>
-                            <div class="chips">
-                                <span>React</span><span>Next.js</span><span>Typescript</span><span>PostgreSQL</span><span>Tailwindcss</span><span>Figma</span><span>Cypress</span><span>Storybook</span><span>Git</span>
-                            </div><a href="#" aria-label="Open project">↗</a>
-                        </div>
-                    </article>
+                    </div>
+
                 </div>
-            </div>
-        </section>
 
-        <section id="testimonials" class="alt">
-            <div class="wrap">
-                <span class="tag">Testimonials</span>
-                <h2 class="title">Nice things people have said about me:</h2>
-                <div class="quotes">
-                    <figure class="quote">
-                        <div class="avatar">👤</div>“Job well done! I am really impressed. He is very very good at what
-                        he does! I would recommend Sagar and will rehire in the future for Frontend development.”<b>John
-                            Doe</b><small>Founder - xyz.com</small>
-                    </figure>
-                    <figure class="quote">
-                        <div class="avatar">👤</div>“Great guy, highly recommended for any COMPLEX front-end development
-                        job! His skills are top-notch and he will be an amazing addition to any team.”<b>John
-                            Doe</b><small>Founder - abc.com</small>
-                    </figure>
-                    <figure class="quote">
-                        <div class="avatar">👤</div>“Sagar was extremely easy and pleasant to work with and he truly
-                        cares about the project being a success. Sagar has a high level of knowledge and was able to
-                        work on my MERN stack application without any issues.”<b>John Doe</b><small>Freelancer</small>
-                    </figure>
+
+               
+                <div class="work-card">
+
+                    <div class="work-top">
+                        <span> DEVELOPMENT</span>
+                        <i class="ri-arrow-up-right-line"></i>
+                    </div>
+
+                    <div class="project-preview preview-two">
+                        <i class="ri-code-s-slash-line"></i>
+                    </div>
+
+                    <div class="work-info">
+                        <h3>Personal Website</h3>
+                        <p>A responsive website built with HTML and CSS.</p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+
                 </div>
-            </div>
-        </section>
 
-        <section id="contact" class="contact">
-            <div class="wrap">
-                <span class="tag">Get in touch</span>
-                <p>What’s next? Feel free to reach out to me if you’re looking for a developer, have a query, or simply
-                    want to connect.</p>
-                <div class="big">✉ <a href="mailto:reachsagarshah@gmail.com">reachsagarshah@gmail.com</a></div>
-                <div class="big">📞 <a href="tel:+918980500565">+91 8980500565</a></div>
-                <p class="note">You may also find me on these platforms!</p>
-                <div class="socials">
-                    <a href="#" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <path
-                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 00-1-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0020 4.8 5 5 0 0019.9 1S18.7.7 16 2.5a13.4 13.4 0 00-7 0C6.3.7 5.1 1 5.1 1A5 5 0 005 4.8a5.4 5.4 0 00-1.5 3.8c0 5.4 3.3 6.5 6.4 7a3.4 3.4 0 00-1 2.6V22" />
-                        </svg></a>
-                    <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2">
-                            <path
-                                d="M23 3a10.9 10.9 0 01-3.1 1.5 4.5 4.5 0 00-7.7 4.1A12.9 12.9 0 013 4.1s-4 9 5 13a13 13 0 01-8 2c9 5 20 0 20-11.5 0-.3 0-.6-.1-.8A7.7 7.7 0 0023 3z" />
-                        </svg></a>
+
+               
+                <div class="work-card">
+
+                    <div class="work-top">
+                        <span> CREATIVE DESIGN</span>
+                        <i class="ri-arrow-up-right-line"></i>
+                    </div>
+
+                    <div class="project-preview preview-three">
+                        <i class="ri-palette-line"></i>
+                    </div>
+
+                    <div class="work-info">
+                        <h3>Creative Exploration</h3>
+                        <p>A visual exploration of modern digital design.</p>
+
+                        <div class="project-tags">
+                            <span>Figma</span>
+                            <span>Creative</span>
+                        </div>
+                    </div>
+
                 </div>
+
             </div>
-        </section>
-    </main>
 
-    <footer>© 2023 <a href="#">Designed</a> and <a href="#">coded</a> with ❤ by Sagar Shah</footer>
+        </div>
 
-    <script src="script.js"></script>
+    </section>
+
+
+ 
+    <section class="contact section" id="contact">
+
+        <div class="container contact-content">
+
+            <span class="section-label">04 / GET IN TOUCH</span>
+
+            <h2>Have a project<br>
+                in <span>mind?</span>
+            </h2>
+
+            <p>
+                I'm always open to conversations, collaborations
+                and opportunities. Let's create something meaningful.
+            </p>
+
+            <a href="mailto:victoriachinaza74@gmail.com" class="gold-button">
+                Send Me an Email
+                <i class="ri-arrow-up-right-line"></i>
+            </a>
+
+            <div class="social-links">
+
+                <a href="https://www.linkedin.com/in/chinaza-victoria" target="_blank" aria-label="LinkedIn">
+                    <i class="ri-linkedin-fill"></i>
+                </a>
+
+                <a href="https://www.behance.net/chinazavictoria" target="_blank" aria-label="Behance">
+                    <i class="ri-behance-fill"></i>
+                </a>
+
+                <a href="https://github.com/Tru-gold004" target="_blank" aria-label="GitHub">
+                    <i class="ri-github-fill"></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                    <i class="ri-instagram-line"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-main">
+
+         
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    PORT<span>FOLIO.</span>
+                </a>
+
+                <p>
+                    Creating meaningful digital experiences
+                    through creativity, design and technology.
+                </p>
+
+                <a href="mailto:victoriachinaza74@gmail.com" class="footer-email">
+                victoriachinaza74@gmail.com
+                    <i class="ri-arrow-up-right-line"></i>
+                </a>
+            </div>
+
+
+            <div class="footer-links">
+                <h4>QUICK LINKS</h4>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#skills">My Skills</a>
+                <a href="#work">My Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+
+            <div class="footer-social">
+                <h4>FOLLOW ME</h4>
+
+                <a href="https://www.linkedin.com/in/chinaza-victoria" target="_blank" rel="noopener noreferrer">
+                    <i class="ri-linkedin-fill"></i> LinkedIn
+                </a>
+
+                <a href="https://www.behance.net/chinazavictoria" target="_blank" rel="noopener noreferrer">
+                    <i class="ri-behance-fill"></i> Behance
+                </a>
+
+                <a href="https://github.com/Tru-gold004" target="_blank" rel="noopener noreferrer">
+                    <i class="ri-github-fill"></i> GitHub
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <i class="ri-instagram-line"></i> Instagram
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 PORTFOLIO. All Rights Reserved.
+            </p>
+
+            <p>
+                Designed with <span>♥</span> and creativity.
+            </p>
+
+            <a href="#home" class="back-to-top">
+                BACK TO TOP
+                <i class="ri-arrow-up-line"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
 </body>
 
 </html>
